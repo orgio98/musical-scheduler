@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <defs>
+    <radialGradient id="spot" cx="90" cy="150" r="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E9B44C" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#E9B44C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curtL" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#7A2234"/>
+      <stop offset="0.55" stop-color="#A03448"/>
+      <stop offset="1" stop-color="#C2455B"/>
+    </linearGradient>
+    <linearGradient id="curtR" x1="1" x2="0" y1="0" y2="0">
+      <stop offset="0" stop-color="#7A2234"/>
+      <stop offset="0.55" stop-color="#A03448"/>
+      <stop offset="1" stop-color="#C2455B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 암전된 객석 배경 -->
+  <rect width="180" height="180" fill="#1B0F14"/>
+
+  <!-- 스포트라이트와 무대 바닥 -->
+  <ellipse cx="90" cy="150" rx="70" ry="40" fill="url(#spot)"/>
+  <ellipse cx="90" cy="152" rx="44" ry="9" fill="#E9B44C" opacity="0.35"/>
+
+  <!-- 좌우 커튼 -->
+  <path d="M0 0 H70 C62 50 44 100 56 146 C34 146 14 158 0 172 Z" fill="url(#curtL)"/>
+  <path d="M180 0 H110 C118 50 136 100 124 146 C146 146 166 158 180 172 Z" fill="url(#curtR)"/>
+  <path d="M22 18 C22 70 18 120 14 160 M42 18 C40 70 34 115 34 148" stroke="#6A1C2C" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M158 18 C158 70 162 120 166 160 M138 18 C140 70 146 115 146 148" stroke="#6A1C2C" stroke-width="3" fill="none" opacity="0.6"/>
+
+  <!-- 위쪽 장막 -->
+  <rect width="180" height="18" fill="#A03448"/>
+  <g fill="#A03448">
+    <circle cx="15" cy="18" r="15"/><circle cx="45" cy="18" r="15"/><circle cx="75" cy="18" r="15"/>
+    <circle cx="105" cy="18" r="15"/><circle cx="135" cy="18" r="15"/><circle cx="165" cy="18" r="15"/>
+  </g>
+  <rect y="0" width="180" height="5" fill="#E9B44C" opacity="0.9"/>
+
+  <!-- 무대 가운데 음표 -->
+  <g fill="#E9B44C">
+    <ellipse cx="82" cy="122" rx="15" ry="11" transform="rotate(-22 82 122)"/>
+    <rect x="93" y="58" width="6" height="64" rx="2"/>
+    <path d="M96 58 C104 70 122 74 120 98 C116 86 108 82 99 80 Z"/>
+  </g>
+</svg>
