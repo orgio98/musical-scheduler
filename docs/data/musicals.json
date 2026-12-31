@@ -1,5 +1,69 @@
 [
   {
+    "id": "PF309815",
+    "공연명": "아기돼지 삼형제 [서울 영등포]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "롯데백화점 [영등포]",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309815_261230_134454.jpg",
+    "출연진": " ",
+    "런타임": "55분",
+    "티켓가격": "전석 40,000원",
+    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:00)",
+    "제작사": "(주)조이컬처",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1801709 | 예스24: https://ticket.yes24.com/Perf/61558",
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309805",
+    "공연명": "모태솔로 마법사",
+    "시작일": "2027-01-16",
+    "종료일": "2027-01-17",
+    "공연장": "대학로 무하아트센터",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309805_261230_125900.jpg",
+    "출연진": "황지환, 황수빈, 정지아",
+    "런타임": "1시간",
+    "티켓가격": "전석 40,000원",
+    "공연시간": "토요일 ~ 일요일(14:00,16:00,19:00)",
+    "제작사": "극단 무하, 극단 무하",
+    "예매처": "타임티켓: https://timeticket.co.kr/product/7668",
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309783",
+    "공연명": "비밥 (BIBAP) [문경]",
+    "시작일": "2027-01-08",
+    "종료일": "2027-01-09",
+    "공연장": "문경문화예술회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309783_261230_111123.jpg",
+    "출연진": " ",
+    "런타임": "1시간 20분",
+    "티켓가격": "전석 3,000원",
+    "공연시간": "금요일(19:30), 토요일(19:30)",
+    "제작사": " ",
+    "예매처": "문경문화예술회관: http://gbmgticket.moonhwain.kr/rsvc/rsv_pm.html?b_id=gbmg&p_idx=380",
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309767",
+    "공연명": "109 합창단 [용인]",
+    "시작일": "2027-01-29",
+    "종료일": "2027-01-30",
+    "공연장": "용인시평생학습관 (여성회관)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309767_261230_103157.jpg",
+    "출연진": "박철웅, 이지연, 이동준, 장정은, 추보경, 홍지수, 최강현 등",
+    "런타임": "1시간 40분",
+    "티켓가격": "전석 10,000원",
+    "공연시간": "금요일(19:30), 토요일(15:00)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1801693",
+    "상세갱신": "2026-12-31"
+  },
+  {
     "id": "PF309679",
     "공연명": "미운 아기 오리 [구미]",
     "시작일": "2027-01-16",
@@ -156,8 +220,8 @@
     "티켓가격": "전석 20,000원",
     "공연시간": "금요일(19:30)",
     "제작사": " ",
-    "예매처": "엔티켓: https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4556",
-    "상세갱신": "2026-12-24"
+    "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018000 | 엔티켓: https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4556",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309438",
@@ -256,6 +320,22 @@
     "상세갱신": "2026-12-27"
   },
   {
+    "id": "PF309321",
+    "공연명": "겨울왕국: 겨울이야기 [강릉]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "강릉원주대학교 해람문화관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309321_261221_131554.jpg",
+    "출연진": " ",
+    "런타임": "55분",
+    "티켓가격": "전석 40,000원",
+    "공연시간": "토요일(11:00,13:30,15:30)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1806485",
+    "상세갱신": "2026-12-25"
+  },
+  {
     "id": "PF309301",
     "공연명": "실비아, 살다",
     "시작일": "2027-01-02",
@@ -285,7 +365,7 @@
     "공연시간": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
     "제작사": "(주)뉴프로덕션, (주)뉴프로덕션",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67711 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017782",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309237",
@@ -302,6 +382,22 @@
     "제작사": "극단 HI뮤지컬컴퍼니",
     "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017732",
     "상세갱신": "2026-12-25"
+  },
+  {
+    "id": "PF309161",
+    "공연명": "낙동아트센터 개관1주년 페스티벌, 80일간의 세계일주",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "낙동아트센터",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309161_261217_143051.jpg",
+    "출연진": "김성우, 김륜호, 김율, 전자연, 배문수, 김비채, 우한수 등",
+    "런타임": "1시간 35분",
+    "티켓가격": "전석 20,000원",
+    "공연시간": "토요일(15:00,19:00)",
+    "제작사": "(주)예술은 공유다, (주)이터널저니, 낙동아트센터, 어댑터 시어터(Adapter.Theater)",
+    "예매처": "예스24: https://ticket.yes24.com/Perf/61529",
+    "상세갱신": "2026-12-26"
   },
   {
     "id": "PF309153",
@@ -349,7 +445,23 @@
     "공연시간": "토요일(11:00,14:00)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1802748",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309090",
+    "공연명": "헬로카봇: 카봇크루가 되어줘! [의정부]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "의정부예술의전당",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309090_261216_145918.gif",
+    "출연진": " ",
+    "런타임": "1시간 10분",
+    "티켓가격": "전석 70,000원",
+    "공연시간": "토요일(11:00,14:00,16:00), 일요일(11:00,14:00)",
+    "제작사": "극단 국민",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67658 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1802744 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017728",
+    "상세갱신": "2026-12-25"
   },
   {
     "id": "PF309081",
@@ -368,6 +480,22 @@
     "상세갱신": "2026-12-30"
   },
   {
+    "id": "PF309077",
+    "공연명": "신데렐라 [시흥]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "시흥ABC행복학습센터",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309077_261216_140207.jpg",
+    "출연진": " ",
+    "런타임": "55분",
+    "티켓가격": "전석 40,000원, 사전예약 10,000원",
+    "공연시간": "토요일(11:00,13:00,15:00)",
+    "제작사": " ",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67673 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1804120",
+    "상세갱신": "2026-12-26"
+  },
+  {
     "id": "PF309075",
     "공연명": "캣츠 내한공연 (Musical CATS) [경주]",
     "시작일": "2027-01-15",
@@ -381,7 +509,23 @@
     "공연시간": "금요일(19:00), 토요일 ~ 일요일(14:00,19:00)",
     "제작사": "그리핀 윌리엄스 엔터테인먼트(Griffin Williams Entertainment)(구.GWB Entertainment), 에스앤코(S&CO)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67572 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1800127",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309056",
+    "공연명": "미녀와 야수 [인천]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "청라복합문화센터 블루노바홀",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309056_261216_131224.jpg",
+    "출연진": " ",
+    "런타임": "50분",
+    "티켓가격": "현장판매 14,900원, 사전예약 9,900원",
+    "공연시간": "토요일(11:00,14:00)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1800732",
+    "상세갱신": "2026-12-26"
   },
   {
     "id": "PF309047",
@@ -397,7 +541,23 @@
     "공연시간": "토요일(11:00,14:00,16:00)",
     "제작사": "아리커뮤니케이션즈",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1801812 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017726",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309045",
+    "공연명": "호두까기인형 [충남]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "충남도청 문예회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309045_261216_113305.jpg",
+    "출연진": " ",
+    "런타임": "1시간",
+    "티켓가격": "전석 50,000원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": "극단 복주머니",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67651 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1802558 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017716",
+    "상세갱신": "2026-12-29"
   },
   {
     "id": "PF309040",
@@ -413,7 +573,7 @@
     "공연시간": "금요일(19:30), 토요일 ~ 일요일(14:00,19:00)",
     "제작사": "(재) 평택시문화재단(평택아트센터), 그리핀 윌리엄스 엔터테인먼트(Griffin Williams Entertainment)(구.GWB Entertainment), 에스앤코(S&CO)",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1807256 | 예스24: https://ticket.yes24.com/Perf/61502",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309028",
@@ -444,8 +604,8 @@
     "티켓가격": "R석 110,000원, S석 80,000원, A석 50,000원",
     "공연시간": "화요일(19:30), 수요일(14:30,19:30), 목요일 ~ 금요일(19:30), 토요일(14:00,19:00), 일요일(14:00)",
     "제작사": "(재)서울예술단, (재)서울예술단",
-    "예매처": "국립극장: https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267255 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
-    "상세갱신": "2026-12-24"
+    "예매처": "국립극장: https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267255 | 나눔티켓: https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14273 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308964",
@@ -464,22 +624,6 @@
     "상세갱신": "2026-12-25"
   },
   {
-    "id": "PF308941",
-    "공연명": "윈디시티",
-    "시작일": "2026-12-21",
-    "종료일": "2026-12-30",
-    "공연장": "윤당아트홀",
-    "상태": "공연중",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
-    "출연진": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
-    "런타임": "1시간 50분",
-    "티켓가격": "주말 80,000원, 평일 70,000원",
-    "공연시간": "월요일 ~ 목요일(19:30), 토요일(15:00,19:00), 일요일(17:00), HOL(15:00,19:00)",
-    "제작사": "극단 쏠라이트미션",
-    "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017665",
-    "상세갱신": "2026-12-30"
-  },
-  {
     "id": "PF308917",
     "공연명": "라푼젤 [대전]",
     "시작일": "2027-01-23",
@@ -494,6 +638,22 @@
     "제작사": "나루뮤지컬컴퍼니(나루기획)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67563",
     "상세갱신": "2026-12-27"
+  },
+  {
+    "id": "PF308886",
+    "공연명": "다이노: 쥬라기대모험 [인천]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "남동소래아트홀",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308886_261214_141006.jpg",
+    "출연진": " ",
+    "런타임": "1시간 5분",
+    "티켓가격": "전석 50,000원, 사전예약 19,900원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": " ",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67609 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1800419",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308882",
@@ -528,22 +688,6 @@
     "상세갱신": "2026-12-30"
   },
   {
-    "id": "PF308848",
-    "공연명": "아기돼지삼형제 [서울 영등포]",
-    "시작일": "2027-01-16",
-    "종료일": "2027-01-17",
-    "공연장": "롯데백화점 [영등포]",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308848_261214_114221.jpg",
-    "출연진": " ",
-    "런타임": "55분",
-    "티켓가격": "전석 40,000원",
-    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:00)",
-    "제작사": "(주)조이컬처",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1801709 | 예스24: https://ticket.yes24.com/Perf/61558",
-    "상세갱신": "2026-12-28"
-  },
-  {
     "id": "PF308839",
     "공연명": "겨울이야기 [전남광주]",
     "시작일": "2027-01-09",
@@ -574,22 +718,6 @@
     "제작사": "안녕컴퍼니",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1799781 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017634",
     "상세갱신": "2026-12-25"
-  },
-  {
-    "id": "PF308833",
-    "공연명": "대구문화예술회관 송년음악회: 헬로우, 피아노 맨 [대구]",
-    "시작일": "2026-12-30",
-    "종료일": "2026-12-30",
-    "공연장": "대구문화예술회관",
-    "상태": "공연중",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308833_261214_110541.gif",
-    "출연진": "김소향, 임강성, 송유택, 조환지, 백인태, 유슬기, 김채이 등",
-    "런타임": "1시간 40분",
-    "티켓가격": "R석 30,000원, S석 20,000원, A석 10,000원",
-    "공연시간": "수요일(19:30)",
-    "제작사": "대구문화예술회관",
-    "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017593",
-    "상세갱신": "2026-12-30"
   },
   {
     "id": "PF308829",
@@ -669,7 +797,7 @@
     "공연시간": "일요일(11:00,14:00)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1799206",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308739",
@@ -685,7 +813,7 @@
     "공연시간": "일요일(11:00,13:00,15:00)",
     "제작사": "극단 여기",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67555 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1798466",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308733",
@@ -717,7 +845,7 @@
     "공연시간": "토요일(11:00,14:00,16:00)",
     "제작사": "아리커뮤니케이션즈",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1797074 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017538",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308648",
@@ -733,7 +861,7 @@
     "공연시간": "토요일 ~ 일요일(14:00,18:00)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1787784",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308634",
@@ -749,7 +877,7 @@
     "공연시간": "화요일(19:30), 수요일(14:00,19:30), 목요일(19:30), 금요일(14:00,19:30), 토요일(14:00,19:30), 일요일(15:00)",
     "제작사": "(주)EMK뮤지컬컴퍼니, (주)EMK뮤지컬컴퍼니, (주)카카오엔터테인먼트 (구. 카카오엠)",
     "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017078 | 멜론티켓: https://ticket.melon.com/performance/index.htm?prodId=214417 | 예스24: https://ticket.yes24.com/Perf/61507",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308585",
@@ -765,7 +893,23 @@
     "공연시간": "토요일(11:00,14:00)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1794330",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF308582",
+    "공연명": "정글북 [과천]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "과천시민회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308582_261209_135227.png",
+    "출연진": " ",
+    "런타임": "50분",
+    "티켓가격": "1인권 판매석(예매가) 14,900원, 특가 판매석(예매가) 9,900원, 극장유보석 9,900원",
+    "공연시간": "토요일(11:00,14:00)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1795976",
+    "상세갱신": "2026-12-28"
   },
   {
     "id": "PF308578",
@@ -781,7 +925,7 @@
     "공연시간": "토요일(14:00,18:30), 일요일(14:00)",
     "제작사": " ",
     "예매처": "강릉아트센터: http://gn.moonhwain.net/rsvc/rsv_pm.html?b_id=gn&p_idx=1464",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308502",
@@ -798,6 +942,22 @@
     "제작사": "(주)아이코닉스, (주)이에스생활문화 (ES생활문화), (주)이에스생활문화 (ES생활문화), 제이문화기획",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67521 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1796995",
     "상세갱신": "2026-12-25"
+  },
+  {
+    "id": "PF308492",
+    "공연명": "호두까기인형 [평택]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "평택시남부문예회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308492_261208_134614.jpg",
+    "출연진": " ",
+    "런타임": "1시간",
+    "티켓가격": "전석 40,000원, 사전예약 15,000원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": " ",
+    "예매처": "NHN티켓링크: https://www.ticketlink.co.kr/product/67536 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1796694",
+    "상세갱신": "2026-12-29"
   },
   {
     "id": "PF308485",
@@ -829,7 +989,7 @@
     "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
     "제작사": "안녕컴퍼니",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1793572 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017418",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308440",
@@ -877,7 +1037,7 @@
     "공연시간": "토요일 ~ 일요일(11:00,14:00), HOL(11:00,14:00)",
     "제작사": "극단 CT, 극단 CT, 봉컴퍼니",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67475 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1792153",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308384",
@@ -908,8 +1068,8 @@
     "티켓가격": "전석 50,000원",
     "공연시간": "일요일(11:00,13:00,15:00)",
     "제작사": "극단 해미소",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1794587",
-    "상세갱신": "2026-12-24"
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67494 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1794587",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308342",
@@ -973,7 +1133,7 @@
     "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
     "제작사": "(주)애드칸, (주)애드칸",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67519 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1796197 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017326",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308276",
@@ -1069,7 +1229,7 @@
     "공연시간": "토요일(11:00,13:00,15:00)",
     "제작사": "즐겨찾기",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67455 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1793724 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017263",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308160",
@@ -1086,6 +1246,22 @@
     "제작사": "라온",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1789877 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017321",
     "상세갱신": "2026-12-26"
+  },
+  {
+    "id": "PF308130",
+    "공연명": "베베핀, 두근두근 새친구 [군포]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "군포문화예술회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308130_261203_140536.gif",
+    "출연진": " ",
+    "런타임": "1시간 10분",
+    "티켓가격": "VIP석 77,000원",
+    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
+    "제작사": "(주)애드칸, (주)애드칸",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67457 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1792645 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017295",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308090",
@@ -1157,7 +1333,7 @@
     "시작일": "2026-12-31",
     "종료일": "2027-01-31",
     "공연장": "조이마루아트홀",
-    "상태": "공연예정",
+    "상태": "공연중",
     "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307958_261202_104511.jpg",
     "출연진": " ",
     "런타임": "1시간",
@@ -1200,6 +1376,22 @@
     "상세갱신": "2026-12-29"
   },
   {
+    "id": "PF307909",
+    "공연명": "겨울왕국: 겨울이야기 [성남]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "성남아트리움 (구. 성남시민회관)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307909_261201_124845.jpg",
+    "출연진": " ",
+    "런타임": "1시간",
+    "티켓가격": "전석 50,000원",
+    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
+    "제작사": " ",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67378 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789257",
+    "상세갱신": "2026-12-27"
+  },
+  {
     "id": "PF307900",
     "공연명": "나는 반딧불 [서울 강북]",
     "시작일": "2027-01-06",
@@ -1214,6 +1406,38 @@
     "제작사": "(주)뉴스1, (주)뉴스1, (주)리앤우, 아트온K (art on k)",
     "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017167 | 세종문화회관: https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37903&menuNo=1200007",
     "상세갱신": "2026-12-25"
+  },
+  {
+    "id": "PF307899",
+    "공연명": "타키포오, 몬스터 전쟁의 서막: 더 좀비 [남양주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "다산아트홀",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307899_261201_112756.gif",
+    "출연진": " ",
+    "런타임": "1시간 15분",
+    "티켓가격": "R석 70,000원, S석 60,000원",
+    "공연시간": "토요일(11:00,14:00,16:30)",
+    "제작사": "(주)마당플레이웍스(구.마당세실), 조이컬쳐",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1791009 | 놀유니버스: https://nol.yanolja.com/ticket/products/26017192 | 예스24: https://ticket.yes24.com/Perf/61354",
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF307871",
+    "공연명": "미녀와 야수 [광명]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "광명문화예술교육지원센터 광명극장",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307871_261201_100719.jpg",
+    "출연진": " ",
+    "런타임": "1시간",
+    "티켓가격": "전석 40,000원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": "조이컬쳐",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1789906 | 예스24: https://ticket.yes24.com/Perf/61362",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307870",
@@ -1264,6 +1488,22 @@
     "상세갱신": "2026-12-27"
   },
   {
+    "id": "PF307821",
+    "공연명": "똥볶이 할멈: 정의의 맛 [인천]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "인천문화예술회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307821_261130_153454.jpg",
+    "출연진": " ",
+    "런타임": "1시간 10분",
+    "티켓가격": "R석 19,900원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": "(주)이에스생활문화 (ES생활문화), (주)이에스생활문화 (ES생활문화), 슈크림북",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67391 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789367",
+    "상세갱신": "2026-12-30"
+  },
+  {
     "id": "PF307820",
     "공연명": "슈퍼윙스 [아산]",
     "시작일": "2027-01-16",
@@ -1310,22 +1550,6 @@
     "제작사": "(주)더화랑이엔티, (주)더화랑이엔티",
     "예매처": "NHN티켓링크: https://www.ticketlink.co.kr/product/67376 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789258 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017072",
     "상세갱신": "2026-12-25"
-  },
-  {
-    "id": "PF307792",
-    "공연명": "소현, 새벽을 연 자",
-    "시작일": "2026-12-30",
-    "종료일": "2026-12-30",
-    "공연장": "백암아트홀",
-    "상태": "공연중",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307792_261130_142452.jpg",
-    "출연진": "박주혁, 최영우, 전민지, 전하영, 김수빈, 박건우, 박범 등",
-    "런타임": "1시간 40분",
-    "티켓가격": "전석 20,000원",
-    "공연시간": "수요일(19:30)",
-    "제작사": " ",
-    "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017095",
-    "상세갱신": "2026-12-29"
   },
   {
     "id": "PF307782",
@@ -1413,7 +1637,7 @@
     "시작일": "2026-12-31",
     "종료일": "2027-01-31",
     "공연장": "레미어린이극장 [광주수완]",
-    "상태": "공연예정",
+    "상태": "공연중",
     "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307680_261127_141814.jpg",
     "출연진": " ",
     "런타임": "55분",
@@ -1438,6 +1662,22 @@
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1787503 | 예스24: https://ticket.yes24.com/Perf/61296",
     "상세갱신": "2026-12-28"
+  },
+  {
+    "id": "PF307655",
+    "공연명": "겨울왕국 [경기 광주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "광주시문화예술의전당 (구. 남한산성아트홀)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307655_261127_123343.png",
+    "출연진": " ",
+    "런타임": "55분",
+    "티켓가격": "전석 50,000원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": "(주)동방예술극장",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67354 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1788344 | 놀유니버스: https://nol.yanolja.com/ticket/products/26016991",
+    "상세갱신": "2026-12-25"
   },
   {
     "id": "PF307644",
@@ -1468,8 +1708,8 @@
     "티켓가격": "1층석 40,000원, 2층석 30,000원",
     "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
     "제작사": "라온",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1786683 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017052",
-    "상세갱신": "2026-12-24"
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1786683 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017052 | 타임티켓: https://timeticket.co.kr/product/7664",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307632",
@@ -1549,7 +1789,7 @@
     "공연시간": "토요일(14:00,16:30), 일요일(11:00,14:00,16:30)",
     "제작사": " ",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67064 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1780097 | 놀유니버스: https://nol.yanolja.com/ticket/products/26017079",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307479",
@@ -1565,7 +1805,7 @@
     "공연시간": "토요일(13:00,15:00,17:00), 일요일(11:00,14:00,16:00)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1786012",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307436",
@@ -1693,7 +1933,7 @@
     "공연시간": "수요일(14:00,19:30), 목요일(14:00)",
     "제작사": "(사)라하프 (극단 라하프)",
     "예매처": "세종문화회관: https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37885&menuNo=200320 | 예스24: https://ticket.yes24.com/Perf/61208",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307271",
@@ -1758,6 +1998,22 @@
     "제작사": "(주)애드칸, (주)애드칸",
     "예매처": "NHN티켓링크: https://www.ticketlink.co.kr/product/67201 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1783873 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016863",
     "상세갱신": "2026-12-25"
+  },
+  {
+    "id": "PF307224",
+    "공연명": "라푼젤 [진주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "경상대학교 칠암캠퍼스",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307224_261123_145112.jpg",
+    "출연진": " ",
+    "런타임": "55분",
+    "티켓가격": "전석 50,000원, 사전예약 19,900원",
+    "공연시간": "토요일(11:00,14:00,16:00)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1783914",
+    "상세갱신": "2026-12-28"
   },
   {
     "id": "PF307218",
@@ -1965,7 +2221,7 @@
     "공연시간": "토요일 ~ 일요일(11:00,14:00,16:00)",
     "제작사": "(주)조이컬처",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1779350 | 예스24: https://ticket.yes24.com/Perf/61129",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF306861",
@@ -2029,7 +2285,7 @@
     "공연시간": "금요일(19:30), 토요일 ~ 일요일(17:00), HOL(17:00)",
     "제작사": "(주)상상플레이스, (주)상상플레이스",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1746145 | 놀유니버스: https://nol.yanolja.com/ticket/products/26015904 | 타임티켓: https://timeticket.co.kr/product/7516",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF306847",
@@ -2061,7 +2317,23 @@
     "공연시간": "토요일(11:00,14:00,16:00), 일요일(11:00,14:00)",
     "제작사": "극단 아이 (뮤지컬)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67057 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1779815",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF306831",
+    "공연명": "인싸가족 [청주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "청주예술의전당",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306831_261118_143041.jpg",
+    "출연진": " ",
+    "런타임": "1시간 5분",
+    "티켓가격": "R석 70,000원, S석 50,000원",
+    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
+    "제작사": "(주) 씬앤뮤지스",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67062 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1781972 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016559",
+    "상세갱신": "2026-12-27"
   },
   {
     "id": "PF306787",
@@ -2252,8 +2524,8 @@
     "티켓가격": "VIP석 70,000원, R석 50,000원",
     "공연시간": "화요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(14:00,18:00)",
     "제작사": "(주)문화아이콘, 플레이그라운드",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66700 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1779293 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017836 | 클립서비스주식회사: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79588",
-    "상세갱신": "2026-12-24"
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66700 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1779293 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017836 | 클립서비스주식회사: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79588 | 타임티켓: https://timeticket.co.kr/product/7667",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF306459",
@@ -2261,7 +2533,7 @@
     "시작일": "2026-12-31",
     "종료일": "2026-12-31",
     "공연장": "KT&G 상상마당 대치아트홀",
-    "상태": "공연예정",
+    "상태": "공연중",
     "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
     "출연진": "김찬종, 이효은, 문경초, 김보근, 장민수, 옥경민, 박혜원 등",
     "런타임": "2시간",
@@ -2396,8 +2668,8 @@
     "티켓가격": "R석 66,000원, S석 44,000원",
     "공연시간": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
     "제작사": "(주)뉴프로덕션, (주)뉴프로덕션",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66907 | 예스24: https://ticket.yes24.com/Perf/61103",
-    "상세갱신": "2026-12-24"
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66907 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1812156 | 예스24: https://ticket.yes24.com/Perf/61103",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF306180",
@@ -2637,7 +2909,7 @@
     "공연시간": "토요일(13:00,15:00,17:00)",
     "제작사": "조이컬쳐",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1773198 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015954 | 예스24: https://ticket.yes24.com/Perf/61025",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF305735",
@@ -2654,6 +2926,22 @@
     "제작사": "엠스테이지",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1574890 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015982",
     "상세갱신": "2026-12-30"
+  },
+  {
+    "id": "PF305708",
+    "공연명": "빨간 모자와 늑대 [광주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-30",
+    "공연장": "광주디자인센터",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305708_261109_110320.png",
+    "출연진": " ",
+    "런타임": "50분",
+    "티켓가격": "현장판매 35,000원, 사전예약 9,900원",
+    "공연시간": "토요일(11:00,14:00)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1768424",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF305700",
@@ -2816,6 +3104,22 @@
     "상세갱신": "2026-12-30"
   },
   {
+    "id": "PF305240",
+    "공연명": "로보카폴리: 브룸스타운의 에너지를 지켜라! [청주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "청주아트홀 (구. 청주시민회관)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305240_261103_125104.gif",
+    "출연진": " ",
+    "런타임": "1시간 5분",
+    "티켓가격": "R석 66,000원",
+    "공연시간": "토요일(11:00,14:00,16:30), 일요일(11:00,14:00)",
+    "제작사": "(주)더화랑이엔티, (주)더화랑이엔티",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66690 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1768765 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015753",
+    "상세갱신": "2026-12-25"
+  },
+  {
     "id": "PF305226",
     "공연명": "로보카폴리: 브룸스타운의 에너지를 지켜라! [진주]",
     "시작일": "2027-01-16",
@@ -2925,7 +3229,7 @@
     "공연시간": "토요일(11:00,14:00,16:00)",
     "제작사": "도희콘텐츠랩, 아폴론art컴퍼니",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1765807 | 놀유니버스: https://nol.yanolja.com/ticket/products/26015864 | 타임티켓: https://timeticket.co.kr/product/7524",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF305046",
@@ -2989,7 +3293,7 @@
     "공연시간": "토요일 ~ 일요일(11:00,14:00,16:00)",
     "제작사": " ",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66553 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1764419",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF304970",
@@ -3040,6 +3344,22 @@
     "상세갱신": "2026-12-28"
   },
   {
+    "id": "PF304937",
+    "공연명": "렛잇고3 [광주]",
+    "시작일": "2027-01-30",
+    "종료일": "2027-01-31",
+    "공연장": "전남광주통합특별시 예술의전당 (구. 광주예술의전당)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304937_261030_135139.png",
+    "출연진": "박성은, 서가영, 노지수, 박성곤, 이호성, 정민, 임신아 등",
+    "런타임": "1시간 10분",
+    "티켓가격": "R석 40,000원",
+    "공연시간": "토요일(14:00,16:00), 일요일(11:00,14:00)",
+    "제작사": "극단 예일, 극단 예일",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66634 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1766896",
+    "상세갱신": "2026-12-30"
+  },
+  {
     "id": "PF304789",
     "공연명": "한글용사 아이야 라이브ver. 달라도 친구야! [서울]",
     "시작일": "2026-12-24",
@@ -3085,7 +3405,7 @@
     "공연시간": "토요일(14:00,17:00), 일요일(11:00,14:00)",
     "제작사": "극단 예일",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66525 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1765298",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF304574",
@@ -3101,7 +3421,7 @@
     "공연시간": "화요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
     "제작사": "(주) 아더스 이니티움 (Arthus Initium), (주) 아더스 이니티움 (Arthus Initium)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66527 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1764038 | 예스24: https://ticket.yes24.com/Perf/60772",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF304555",
@@ -3181,7 +3501,7 @@
     "공연시간": "수요일(11:30), 목요일 ~ 금요일(11:30,14:30), 토요일 ~ 일요일(11:30,14:30,16:30), HOL(11:30,14:30)",
     "제작사": "더핑크퐁컴퍼니(주), 주식회사 라이브커넥션",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66422 | 나눔티켓: https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14189 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1760721 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015158",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF304086",
@@ -3261,7 +3581,7 @@
     "공연시간": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
     "제작사": "낭만바리케이트, 낭만바리케이트",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66282 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1756533 | 코스타(Coaster): https://ticket.co-star.kr/shop/item.php?it_id=1795152989 | 타임티켓: https://timeticket.co.kr/product/7611",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF303588",
@@ -3421,7 +3741,7 @@
     "공연시간": "화요일(19:30), 수요일(14:30,19:30), 목요일(19:30), 금요일(14:30,19:30), 토요일(14:00,19:00), 일요일(14:00), HOL(14:00,19:00)",
     "제작사": "(주)샘컴퍼니, (주)샘컴퍼니, 스튜디오선데이, 스튜디오선데이",
     "예매처": "2TM(우리은행): https://www.2tm.co.kr/ticket/11085 | NHN티켓링크: http://www.ticketlink.co.kr/product/66039 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1749684 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014015",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF302516",
@@ -3437,7 +3757,7 @@
     "공연시간": "화요일(19:30), 수요일(14:30,19:30), 목요일(19:30), 금요일(14:30,19:30), 토요일(14:00,19:00), 일요일(15:00), HOL(14:00,19:00)",
     "제작사": "(주)EMK뮤지컬컴퍼니, (주)카카오엔터테인먼트 (구. 카카오엠)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66772 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1772218 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013993 | 멜론티켓: https://ticket.melon.com/performance/index.htm?prodId=213984",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF302462",
@@ -3549,7 +3869,7 @@
     "공연시간": "화요일(20:00), 수요일(16:00,20:00), 목요일(20:00), 금요일(16:00,20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
     "제작사": "(주)네오프로덕션, (주)네오프로덕션",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/65819 | 예스24: https://ticket.yes24.com/Perf/60316 | 코스타(Coaster): https://ticket.co-star.kr/shop/item.php?it_id=1792409787 | 타임티켓: https://timeticket.co.kr/product/7565",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF301565",
@@ -3693,7 +4013,7 @@
     "공연시간": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
     "제작사": "(주)웰컴퍼니, (주)웰컴퍼니",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/65623 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1738405 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013198 | 타임티켓: https://timeticket.co.kr/product/7610",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF300790",
@@ -3725,7 +4045,7 @@
     "공연시간": "화요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
     "제작사": "(주)아이엠웍스, 네버엔딩플레이(N.E.P Contents), 네버엔딩플레이(N.E.P Contents)",
     "예매처": "L티켓: https://l-ticket.co.kr/product/detail/155 | NHN티켓링크: http://www.ticketlink.co.kr/product/65502 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1744810 | 클립서비스주식회사: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79539 | 타임티켓: https://timeticket.co.kr/product/7526",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF299346",
@@ -3757,7 +4077,7 @@
     "공연시간": "화요일 ~ 금요일(10:00,11:30), 토요일(11:40)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1235604",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF296104",
@@ -3773,7 +4093,7 @@
     "공연시간": "화요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00)",
     "제작사": "(주)신시컴퍼니, (주)신시컴퍼니",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1762601 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193 | 신시컴퍼니: http://www.iseensee.com/Home/Perf/MakingDetail.aspx?IdPerf=1223 | 클립서비스주식회사: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79517",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF295172",
@@ -3885,7 +4205,7 @@
     "공연시간": "수요일 ~ 금요일(19:30), 토요일 ~ 일요일(14:00,18:30), HOL(15:00)",
     "제작사": "(주)씨에이치수박, (주)씨에이치수박",
     "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26007159 | 코스타(Coaster): https://ticket.co-star.kr/shop/item.php?it_id=1792664471",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF286545",
@@ -3939,7 +4259,7 @@
     "id": "PF273014",
     "공연명": "스폿라이트 [대학로]",
     "시작일": "2025-08-28",
-    "종료일": "2026-12-31",
+    "종료일": "2027-01-31",
     "공연장": "스폿라이트",
     "상태": "공연중",
     "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF273014_260702_163452.gif",
@@ -4061,7 +4381,7 @@
     "공연시간": "화요일 ~ 목요일(20:00), 금요일(16:00,20:00), 토요일(16:00,20:00), 일요일(15:00,19:00)",
     "제작사": "(유)브러쉬씨어터, 터치파이브",
     "예매처": "공기: https://dash.gongki.com/reserve?eventId=1765685832 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1323770 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24014659 | 코스타(Coaster): https://ticket.co-star.kr/shop/item.php?it_id=1771908991 | 클립서비스주식회사: https://www.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=78223",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF249563",
@@ -4109,7 +4429,7 @@
     "공연시간": "월요일 ~ 금요일(17:00), 토요일 ~ 일요일(17:00), HOL(17:00)",
     "제작사": "(주)펜타토닉, (주)펜타토닉",
     "예매처": "CJ올리브네트웍스: https://www.thepainters.co.kr/%EC%84%9C%EB%8C%80%EB%AC%B8%EC%A0%84%EC%9A%A9%EA%B4%80 | NHN티켓링크: http://www.ticketlink.co.kr/product/50505 | 네이버N예약: https://booking.naver.com/booking/12/bizes/942356 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146 | 타임티켓: https://www.timeticket.co.kr/?number=5694",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF237479",
@@ -4125,7 +4445,7 @@
     "공연시간": "월요일 ~ 금요일(14:00,17:00,20:00), 토요일 ~ 일요일(14:00,17:00,20:00)",
     "제작사": "(주)펜타토닉, (주)펜타토닉",
     "예매처": "CJ올리브네트웍스: https://www.thepainters.co.kr/%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%84%EC%9A%A9%EA%B4%80 | NHN티켓링크: http://www.ticketlink.co.kr/product/48982 | 네이버N예약: https://booking.naver.com/booking/12/bizes/788443 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22014959 | 멜론티켓: https://ticket.melon.com/performance/index.htm?prodId=211235 | 예스24: https://ticket.yes24.com/Perf/49034 | 카카오톡예약하기: https://booking.kakao.com/detail/ticket/14818 | 쿠팡: https://trip.coupang.com/tp/products/100000013257 | 클립서비스주식회사: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=78452 | 타임티켓: https://timeticket.co.kr/product/5636 | 티몬: www.tmon.co.kr/deal/26542896186",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF236674",
@@ -4141,7 +4461,7 @@
     "공연시간": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(14:00,16:20)",
     "제작사": "극단 무하, 극단 무하",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/963985 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24007874 | 타임티켓: https://timeticket.co.kr/product/5229 | 티몬: www.tmon.co.kr/deal/25871947066",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF236460",
@@ -4253,7 +4573,7 @@
     "공연시간": "토요일 ~ 일요일(14:00,15:00)",
     "제작사": "극단 하이(SNG 씨어터, 하이뮤지컬컴퍼니), 극단 하이(SNG 씨어터, 하이뮤지컬컴퍼니)",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/496742 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=21001949 | 옥션: http://ticket1.auction.co.kr/VIP/Item?IdPerf=38579",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF150471",
@@ -4270,6 +4590,54 @@
     "제작사": "극단 하이(SNG 씨어터, 하이뮤지컬컴퍼니), 극단 하이(SNG 씨어터, 하이뮤지컬컴퍼니)",
     "예매처": "네이버N예약: http://booking.naver.com/booking/12/bizes/379382 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=18000670",
     "상세갱신": "2026-12-26"
+  },
+  {
+    "id": "PF309814",
+    "공연명": "화이트 클로버 (WHITE CLAWER)",
+    "시작일": "2027-02-02",
+    "종료일": "2027-04-11",
+    "공연장": "et theatre 1 (구. 눈빛극장)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309814_261230_134235.jpg",
+    "출연진": "전하영, 조성필, 최민경, 유태율, 정의, 박선영, 이새롬 등",
+    "런타임": "1시간 30분",
+    "티켓가격": "전석 66,000원",
+    "공연시간": "화요일 ~ 수요일(20:00), 목요일(16:00,20:00), 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
+    "제작사": "포커스테이지, 포커스테이지",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67880 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1815023",
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309806",
+    "공연명": "미스터 이브 (Mr. EVE) 리딩 쇼케이스",
+    "시작일": "2027-02-01",
+    "종료일": "2027-02-01",
+    "공연장": "KT&G 상상마당 대치아트홀",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309806_261230_130425.gif",
+    "출연진": "이충주, 정평, 전호준, 김명지, 박란주, 김성수, 김기정 등",
+    "런타임": "1시간 20분",
+    "티켓가격": "전석 20,000원",
+    "공연시간": "월요일(19:30)",
+    "제작사": "리드에이치앤피 (Lead H&P)",
+    "예매처": "놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075",
+    "상세갱신": "2026-12-31"
+  },
+  {
+    "id": "PF309803",
+    "공연명": "번개맨 시즌3: 엄마 아빠가 사라진 날",
+    "시작일": "2027-02-20",
+    "종료일": "2027-03-01",
+    "공연장": "티켓링크 1975 씨어터(구.능동 어린이회관)",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309803_261230_123431.gif",
+    "출연진": " ",
+    "런타임": "1시간 5분",
+    "티켓가격": "VIP석 77,000원, R석 66,000원",
+    "공연시간": "화요일 ~ 금요일(11:00), 토요일 ~ 일요일(11:00,14:00,16:30), HOL(11:00,14:00)",
+    "제작사": "(주)DS뮤지컬컴퍼니, (주)DS뮤지컬컴퍼니",
+    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67856 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1814294 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018006",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309682",
@@ -4429,7 +4797,7 @@
     "공연시간": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
     "제작사": "(주)홍컴퍼니, (주)홍컴퍼니",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67715 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017784",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309450",
@@ -4576,22 +4944,6 @@
     "상세갱신": "2026-12-26"
   },
   {
-    "id": "PF309321",
-    "공연명": "겨울왕국: 겨울이야기 [강릉]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "강릉원주대학교 해람문화관",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309321_261221_131554.jpg",
-    "출연진": " ",
-    "런타임": "55분",
-    "티켓가격": "전석 40,000원",
-    "공연시간": "토요일(11:00,13:30,15:30)",
-    "제작사": " ",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1806485",
-    "상세갱신": "2026-12-25"
-  },
-  {
     "id": "PF309286",
     "공연명": "피터팬 [청주]",
     "시작일": "2027-02-21",
@@ -4686,22 +5038,6 @@
     "제작사": "(주)DS뮤지컬컴퍼니, (주)창라이프",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67679 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1805163 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017727",
     "상세갱신": "2026-12-25"
-  },
-  {
-    "id": "PF309161",
-    "공연명": "낙동아트센터 개관1주년 페스티벌, 80일간의 세계일주",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "낙동아트센터",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309161_261217_143051.jpg",
-    "출연진": "김성우, 김륜호, 김율, 전자연, 배문수, 김비채, 우한수 등",
-    "런타임": "1시간 35분",
-    "티켓가격": "전석 20,000원",
-    "공연시간": "토요일(15:00,19:00)",
-    "제작사": "(주)예술은 공유다, (주)이터널저니, 낙동아트센터, 어댑터 시어터(Adapter.Theater)",
-    "예매처": "예스24: https://ticket.yes24.com/Perf/61529",
-    "상세갱신": "2026-12-26"
   },
   {
     "id": "PF309156",
@@ -4800,38 +5136,6 @@
     "상세갱신": "2026-12-27"
   },
   {
-    "id": "PF309090",
-    "공연명": "헬로카봇: 카봇크루가 되어줘! [의정부]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-31",
-    "공연장": "의정부예술의전당",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309090_261216_145918.gif",
-    "출연진": " ",
-    "런타임": "1시간 10분",
-    "티켓가격": "전석 70,000원",
-    "공연시간": "토요일(11:00,14:00,16:00), 일요일(11:00,14:00)",
-    "제작사": "극단 국민",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67658 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1802744 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017728",
-    "상세갱신": "2026-12-25"
-  },
-  {
-    "id": "PF309077",
-    "공연명": "신데렐라 [시흥]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "시흥ABC행복학습센터",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309077_261216_140207.jpg",
-    "출연진": " ",
-    "런타임": "55분",
-    "티켓가격": "전석 40,000원, 사전예약 10,000원",
-    "공연시간": "토요일(11:00,13:00,15:00)",
-    "제작사": " ",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67673 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1804120",
-    "상세갱신": "2026-12-26"
-  },
-  {
     "id": "PF309072",
     "공연명": "신데렐라 [전주]",
     "시작일": "2027-02-13",
@@ -4880,22 +5184,6 @@
     "상세갱신": "2026-12-28"
   },
   {
-    "id": "PF309056",
-    "공연명": "미녀와 야수 [인천]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "청라복합문화센터 블루노바홀",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309056_261216_131224.jpg",
-    "출연진": " ",
-    "런타임": "50분",
-    "티켓가격": "현장판매 14,900원, 사전예약 9,900원",
-    "공연시간": "토요일(11:00,14:00)",
-    "제작사": " ",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1800732",
-    "상세갱신": "2026-12-26"
-  },
-  {
     "id": "PF309048",
     "공연명": "프린세스공주 [서울 강동]",
     "시작일": "2027-02-13",
@@ -4910,22 +5198,6 @@
     "제작사": "극단 이후",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1802643",
     "상세갱신": "2026-12-25"
-  },
-  {
-    "id": "PF309045",
-    "공연명": "호두까기인형 [충남]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "충남도청 문예회관",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309045_261216_113305.jpg",
-    "출연진": " ",
-    "런타임": "1시간",
-    "티켓가격": "전석 50,000원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": "극단 복주머니",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67651 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1802558 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017716",
-    "상세갱신": "2026-12-29"
   },
   {
     "id": "PF309027",
@@ -4989,7 +5261,7 @@
     "공연시간": "토요일(11:00,14:00,16:00)",
     "제작사": "극단 국민",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67642 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1802156",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308912",
@@ -5021,7 +5293,7 @@
     "공연시간": "토요일(11:00,14:00,16:00)",
     "제작사": "(주)이에스생활문화 (ES생활문화), 좋은사람들",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1800601 | 예스24: https://ticket.yes24.com/Perf/61532",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308891",
@@ -5038,22 +5310,6 @@
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1796903",
     "상세갱신": "2026-12-29"
-  },
-  {
-    "id": "PF308886",
-    "공연명": "다이노: 쥬라기대모험 [인천]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "남동소래아트홀",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308886_261214_141006.jpg",
-    "출연진": " ",
-    "런타임": "1시간 5분",
-    "티켓가격": "전석 50,000원, 사전예약 19,900원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": " ",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67609 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1800419",
-    "상세갱신": "2026-12-24"
   },
   {
     "id": "PF308885",
@@ -5232,22 +5488,6 @@
     "상세갱신": "2026-12-25"
   },
   {
-    "id": "PF308582",
-    "공연명": "정글북 [과천]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "과천시민회관",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308582_261209_135227.png",
-    "출연진": " ",
-    "런타임": "50분",
-    "티켓가격": "1인권 판매석(예매가) 14,900원, 특가 판매석(예매가) 9,900원, 극장유보석 9,900원",
-    "공연시간": "토요일(11:00,14:00)",
-    "제작사": " ",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1795976",
-    "상세갱신": "2026-12-28"
-  },
-  {
     "id": "PF308549",
     "공연명": "돼지책 [대전]",
     "시작일": "2027-02-27",
@@ -5278,22 +5518,6 @@
     "제작사": "(주)조이컬처, 극단 이후",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1798679 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017440",
     "상세갱신": "2026-12-30"
-  },
-  {
-    "id": "PF308492",
-    "공연명": "호두까기인형 [평택]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "평택시남부문예회관",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308492_261208_134614.jpg",
-    "출연진": " ",
-    "런타임": "1시간",
-    "티켓가격": "전석 40,000원, 사전예약 15,000원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": " ",
-    "예매처": "NHN티켓링크: https://www.ticketlink.co.kr/product/67536 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1796694",
-    "상세갱신": "2026-12-29"
   },
   {
     "id": "PF308434",
@@ -5405,23 +5629,7 @@
     "공연시간": "토요일(11:00,13:00,15:00)",
     "제작사": "극단 아이 (뮤지컬)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67471 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1793447",
-    "상세갱신": "2026-12-24"
-  },
-  {
-    "id": "PF308130",
-    "공연명": "베베핀, 두근두근 새친구 [군포]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-31",
-    "공연장": "군포문화예술회관",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308130_261203_140536.gif",
-    "출연진": " ",
-    "런타임": "1시간 10분",
-    "티켓가격": "VIP석 77,000원",
-    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
-    "제작사": "(주)애드칸, (주)애드칸",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67457 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1792645 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017295",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF308014",
@@ -5456,54 +5664,6 @@
     "상세갱신": "2026-12-30"
   },
   {
-    "id": "PF307909",
-    "공연명": "겨울왕국: 겨울이야기 [성남]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-31",
-    "공연장": "성남아트리움 (구. 성남시민회관)",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307909_261201_124845.jpg",
-    "출연진": " ",
-    "런타임": "1시간",
-    "티켓가격": "전석 50,000원",
-    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
-    "제작사": " ",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67378 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789257",
-    "상세갱신": "2026-12-27"
-  },
-  {
-    "id": "PF307899",
-    "공연명": "타키포오, 몬스터 전쟁의 서막: 더 좀비 [남양주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "다산아트홀",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307899_261201_112756.gif",
-    "출연진": " ",
-    "런타임": "1시간 15분",
-    "티켓가격": "R석 70,000원, S석 60,000원",
-    "공연시간": "토요일(11:00,14:00,16:30)",
-    "제작사": "(주)마당플레이웍스(구.마당세실), 조이컬쳐",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1791009 | 놀유니버스: https://nol.yanolja.com/ticket/products/26017192 | 예스24: https://ticket.yes24.com/Perf/61354",
-    "상세갱신": "2026-12-24"
-  },
-  {
-    "id": "PF307871",
-    "공연명": "미녀와 야수 [광명]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "광명문화예술교육지원센터 광명극장",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307871_261201_100719.jpg",
-    "출연진": " ",
-    "런타임": "1시간",
-    "티켓가격": "전석 40,000원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": "조이컬쳐",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1789906 | 예스24: https://ticket.yes24.com/Perf/61362",
-    "상세갱신": "2026-12-24"
-  },
-  {
     "id": "PF307847",
     "공연명": "렛잇고: 엘사의 숨겨진 세상 [서울 구로]",
     "시작일": "2027-02-27",
@@ -5520,22 +5680,6 @@
     "상세갱신": "2026-12-28"
   },
   {
-    "id": "PF307821",
-    "공연명": "똥볶이 할멈: 정의의 맛 [인천]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "인천문화예술회관",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307821_261130_153454.jpg",
-    "출연진": " ",
-    "런타임": "1시간 10분",
-    "티켓가격": "R석 19,900원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": "(주)이에스생활문화 (ES생활문화), (주)이에스생활문화 (ES생활문화), 슈크림북",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67391 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789367",
-    "상세갱신": "2026-12-30"
-  },
-  {
     "id": "PF307745",
     "공연명": "바다탐험대 옥토넛 시즌4: 숨겨진 보물을 찾아라! [전주]",
     "시작일": "2027-02-13",
@@ -5549,23 +5693,7 @@
     "공연시간": "토요일(11:00,14:00,16:30), 일요일(11:00,14:00)",
     "제작사": "(주)더화랑이엔티, (주)마당플레이웍스(구.마당세실)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67383 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789309 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017063",
-    "상세갱신": "2026-12-24"
-  },
-  {
-    "id": "PF307655",
-    "공연명": "겨울왕국 [경기 광주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "광주시문화예술의전당 (구. 남한산성아트홀)",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307655_261127_123343.png",
-    "출연진": " ",
-    "런타임": "55분",
-    "티켓가격": "전석 50,000원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": "(주)동방예술극장",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67354 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1788344 | 놀유니버스: https://nol.yanolja.com/ticket/products/26016991",
-    "상세갱신": "2026-12-25"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307647",
@@ -5581,7 +5709,7 @@
     "공연시간": "토요일(12:00,14:00,16:00)",
     "제작사": "극단 아이 (뮤지컬)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67360 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1788505",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF307643",
@@ -5664,22 +5792,6 @@
     "상세갱신": "2026-12-30"
   },
   {
-    "id": "PF307224",
-    "공연명": "라푼젤 [진주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "경상대학교 칠암캠퍼스",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307224_261123_145112.jpg",
-    "출연진": " ",
-    "런타임": "55분",
-    "티켓가격": "전석 50,000원, 사전예약 19,900원",
-    "공연시간": "토요일(11:00,14:00,16:00)",
-    "제작사": " ",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1783914",
-    "상세갱신": "2026-12-28"
-  },
-  {
     "id": "PF307168",
     "공연명": "빨간 모자와 늑대 [여수]",
     "시작일": "2027-01-31",
@@ -5694,22 +5806,6 @@
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1770894",
     "상세갱신": "2026-12-28"
-  },
-  {
-    "id": "PF306831",
-    "공연명": "인싸가족 [청주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-31",
-    "공연장": "청주예술의전당",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306831_261118_143041.jpg",
-    "출연진": " ",
-    "런타임": "1시간 5분",
-    "티켓가격": "R석 70,000원, S석 50,000원",
-    "공연시간": "토요일 ~ 일요일(11:00,14:00,16:30)",
-    "제작사": "(주) 씬앤뮤지스",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67062 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1781972 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016559",
-    "상세갱신": "2026-12-27"
   },
   {
     "id": "PF306479",
@@ -5792,38 +5888,6 @@
     "상세갱신": "2026-12-29"
   },
   {
-    "id": "PF305708",
-    "공연명": "빨간 모자와 늑대 [광주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-30",
-    "공연장": "광주디자인센터",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305708_261109_110320.png",
-    "출연진": " ",
-    "런타임": "50분",
-    "티켓가격": "현장판매 35,000원, 사전예약 9,900원",
-    "공연시간": "토요일(11:00,14:00)",
-    "제작사": " ",
-    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1768424",
-    "상세갱신": "2026-12-24"
-  },
-  {
-    "id": "PF305240",
-    "공연명": "로보카폴리: 브룸스타운의 에너지를 지켜라! [청주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-31",
-    "공연장": "청주아트홀 (구. 청주시민회관)",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305240_261103_125104.gif",
-    "출연진": " ",
-    "런타임": "1시간 5분",
-    "티켓가격": "R석 66,000원",
-    "공연시간": "토요일(11:00,14:00,16:30), 일요일(11:00,14:00)",
-    "제작사": "(주)더화랑이엔티, (주)더화랑이엔티",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66690 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1768765 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015753",
-    "상세갱신": "2026-12-25"
-  },
-  {
     "id": "PF304973",
     "공연명": "신데렐라 [안산]",
     "시작일": "2027-01-31",
@@ -5837,23 +5901,7 @@
     "공연시간": "일요일(11:00,13:00,15:00)",
     "제작사": "극단 아이 (뮤지컬)",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66632 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1766895",
-    "상세갱신": "2026-12-24"
-  },
-  {
-    "id": "PF304937",
-    "공연명": "렛잇고3 [광주]",
-    "시작일": "2027-01-30",
-    "종료일": "2027-01-31",
-    "공연장": "전남광주통합특별시 예술의전당 (구. 광주예술의전당)",
-    "상태": "공연예정",
-    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304937_261030_135139.png",
-    "출연진": "박성은, 서가영, 노지수, 박성곤, 이호성, 정민, 임신아 등",
-    "런타임": "1시간 10분",
-    "티켓가격": "R석 40,000원",
-    "공연시간": "토요일(14:00,16:00), 일요일(11:00,14:00)",
-    "제작사": "극단 예일, 극단 예일",
-    "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/66634 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1766896",
-    "상세갱신": "2026-12-30"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF302226",
@@ -5870,6 +5918,22 @@
     "제작사": "아트큐브",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1744211 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013955 | 클립서비스주식회사: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79466 | 타임티켓: https://timeticket.co.kr/product/7421",
     "상세갱신": "2026-12-28"
+  },
+  {
+    "id": "PF309771",
+    "공연명": "미녀와 야수 [대전 서구]",
+    "시작일": "2027-03-13",
+    "종료일": "2027-03-13",
+    "공연장": "대전 서구 관저문예회관",
+    "상태": "공연예정",
+    "포스터": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309771_261230_104219.jpg",
+    "출연진": " ",
+    "런타임": "50분",
+    "티켓가격": "네이버 1인권 판매석 14,900원, 네이버 특가 판매석 9,900원",
+    "공연시간": "토요일(11:00,14:00)",
+    "제작사": " ",
+    "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1806031",
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309671",
@@ -6109,7 +6173,7 @@
     "공연시간": "일요일(11:00,13:30,15:30)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1806013",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309416",
@@ -6173,7 +6237,7 @@
     "공연시간": "토요일(14:00,19:00), 일요일(14:00)",
     "제작사": "(주)쇼노트, (주)쇼노트, 인엔터",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1806816 | 놀유니버스: http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017824 | 예스24: https://ticket.yes24.com/Perf/61611",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309357",
@@ -6237,7 +6301,7 @@
     "공연시간": "토요일(11:00,14:00)",
     "제작사": " ",
     "예매처": "네이버N예약: https://booking.naver.com/booking/12/bizes/1802542",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   },
   {
     "id": "PF309137",
@@ -6413,6 +6477,6 @@
     "공연시간": "토요일(14:00,16:00), 일요일(11:00,14:00)",
     "제작사": "극단 예일, 극단 예일",
     "예매처": "NHN티켓링크: http://www.ticketlink.co.kr/product/67390 | 네이버N예약: https://booking.naver.com/booking/12/bizes/1789371",
-    "상세갱신": "2026-12-24"
+    "상세갱신": "2026-12-31"
   }
 ]
